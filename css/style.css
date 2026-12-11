@@ -1,6 +1,91 @@
 /*******************************/
 /********* General CSS *********/
 /*******************************/
+.home-featured-services {
+    padding: 70px 0;
+    background: #f4f5f7;
+}
+
+.home-feature-card {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: stretch;
+    margin-bottom: 34px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 8px 30px rgba(3, 15, 39, .10);
+}
+
+.home-feature-card:last-child { margin-bottom: 0; }
+.home-feature-card-reverse .home-feature-main-image { order: 2; }
+.home-feature-card-reverse .home-feature-copy { order: 1; }
+
+.home-feature-main-image {
+    position: relative;
+    min-height: 390px;
+    background: #030f27;
+}
+
+.home-feature-main-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 390px;
+    object-fit: cover;
+}
+
+.home-feature-main-image span {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 15px 22px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    background: linear-gradient(transparent, rgba(3, 15, 39, .85));
+}
+
+.home-feature-copy { padding: 38px 40px; }
+.home-feature-eyebrow { margin-bottom: 8px; color: #bb8612; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+.home-feature-copy h2 { margin-bottom: 13px; font-size: 30px; font-weight: 700; }
+.home-feature-copy > p:not(.home-feature-eyebrow) { margin-bottom: 22px; line-height: 1.75; }
+
+.home-feature-products {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 23px;
+}
+
+.home-feature-products > div { min-width: 0; text-align: center; }
+.home-feature-products img { display: block; width: 100%; height: 72px; margin-bottom: 7px; object-fit: cover; }
+.home-feature-products span { display: block; color: #030f27; font-size: 11px; font-weight: 600; line-height: 1.35; }
+
+.home-feature-link {
+    display: inline-block;
+    padding: 11px 17px;
+    color: #030f27;
+    background: #fdbe33;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.home-feature-link:hover { color: #fff; background: #030f27; }
+.home-feature-link i { margin-left: 7px; }
+
+@media (max-width: 767.98px) {
+    .home-featured-services { padding: 38px 0; }
+    .home-feature-card { grid-template-columns: 1fr; margin-bottom: 22px; }
+    .home-feature-card-reverse .home-feature-main-image,
+    .home-feature-card-reverse .home-feature-copy { order: initial; }
+    .home-feature-main-image, .home-feature-main-image img { min-height: 240px; height: 240px; }
+    .home-feature-copy { padding: 25px 20px; }
+    .home-feature-copy h2 { font-size: 25px; }
+    .home-feature-products { gap: 7px; }
+    .home-feature-products img { height: 62px; }
+    .home-feature-products span { font-size: 10px; }
+}
+
 body {
     color: #666666;
     background: #dddddd;
